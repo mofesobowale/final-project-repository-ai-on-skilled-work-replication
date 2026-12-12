@@ -20,14 +20,18 @@ the time taken, raises output quality, and compresses the grade gap between weak
 5. An extension: a robustness check of the time result using objective time measures instead of self-reported time
 6. A critical assessment of the paper
 
-## Key results
+### Key results
+
+All results use the authors' final sample of 453 participants.
 
 | Result | My replication | Published |
 |---|---|---|
-| Time effect (SD) | -0.76 | -0.75 |
-| Grades effect (SD) | 0.44 | 0.45 |
-| Grade slope, control | 0.411 | 0.41 |
-| Grade slope, ChatGPT | 0.128 | 0.14 |
+| Time effect (SD) | -0.746 | -0.75 (Figure 1A) |
+| Grades effect (SD) | 0.410 | 0.41 (Figure 1B; the text of the paper says 0.45) |
+| Control slope | 0.415 | 0.414 (Figure 2A) |
+| Change in slope | -0.284 | -0.272 (Figure 2A; 0.012 difference unexplained) |
+
+"Published" values are from the *Science* version of the paper (Noy & Zhang, 2023); the working paper (N = 444) reported 0.45 SD for grades.
 
 ## Data
 
